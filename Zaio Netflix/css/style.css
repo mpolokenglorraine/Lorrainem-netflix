@@ -1,0 +1,511 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,500;0,600;0,700;1,300&display=swap');
+
+* {
+    box-sizing: border-box;
+     margin: 0;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+}
+
+.card-title {
+    font-size: 3.125rem;
+    margin-bottom: 0.5rem;
+    line-height: 1.1;
+    font-weight: 600;
+}
+
+.card-subtitle {
+    font-size: 1.625rem;
+    font-weight: 400;
+    margin: 1rem 0;
+}
+.email-form-title {
+    font-size: 1.2rem;
+    font-weight: 400;
+    padding-bottom: 20px;
+}
+.banner-wrap {
+background-image: url(../assets/nflix.bckground.png);
+background-size: cover;
+background-repeat: no-repeat;
+background-position: center;
+height: 100vh;
+border-bottom: 8px solid #222;
+position: relative;
+
+}
+.overlay {
+   position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* semi-transparent black */
+    z-index: 0;  /* make sure it’s above background but below text */ 
+}
+
+h1 {
+    font-size: 3.2rem;
+    color: white;
+}
+
+
+.navbar {
+  display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 45px;
+    margin: 0 45px;
+    padding-top: 45px;  
+
+}
+.navbar svg {
+    height: 32px;
+}
+
+.navbar > a:hover {
+    background: darkred;
+    transition: 0.3s;
+}
+
+.navbar > a {
+    padding: 7px 17px;
+    color: white;
+    background: red;
+    text-decoration: none;
+    border-radius: 3px;
+}
+
+.banner-container {
+   position: relative;
+    z-index: 1; /* above the overlay */
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: calc(100% - 45px);
+    width: 100%;
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 0 20px
+}
+
+/* FORM CONTAINER */
+.get-started-form {
+   display: flex;
+    width: 100%;
+    max-width: 650px;
+    margin-top: 20px
+}
+
+.form-control {
+    display: flex;
+    width: 100%;
+}
+
+.form-control input {
+    flex: 1;
+    font-size: 1rem;
+    border: none;
+    outline: none;
+    padding-left: 15px;
+
+}
+
+.form-control button {
+    padding: 15px 25px;
+    background: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem; 
+}
+
+.form-control button:hover {
+    background: darkred;
+    transition: 0.3s;
+}
+
+/* Make email input background grey */
+.get-started-form input[type="text"],
+.get-started-form input[type="email"] {
+   background-color: #333;  /* dark grey background */
+    color: #fff;             /* white text */
+    border: none;
+    outline: none;
+    padding: 15px;
+    font-size: 1rem;
+    flex: 1;                 /* fills the form width */
+}
+
+.info-container {
+    background: black;
+    color: white;
+    display: flex;
+    padding: 70px 45px;
+}
+
+.info > p::first-line {
+    color: red;
+}
+.info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.tv-container {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tv-container img {
+    z-index: 1;
+}
+
+.tv-container video {
+    position: absolute;
+    width: 100%;
+    max-width: 482px;
+    height: auto;
+}
+
+/* PAGE & FAQ BACKGROUND */
+/* Page background */
+body {
+    background-color: #000;
+    margin: 0;
+}
+
+/* FAQ Section */
+.faq {
+    background-color: #000;
+    color: #fff;
+    padding: 70px 45px;
+    max-width: 900px;
+    margin: 0 auto;
+    font-family: 'Open Sans', sans-serif;
+}
+
+.faq h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* FAQ Items */
+.faq-item {
+    background: #222;           /* grey box always visible */
+    border-radius: 5px;
+    margin-bottom: 10px;
+    padding: 20px 25px;
+}
+
+/* FAQ Question (label) */
+.faq-question {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* Plus/Minus Sign */
+.faq-question .toggle::after {
+    content: '+';
+    font-size: 1.5rem;
+    color: #fff;
+    transition: transform 0.3s;
+}
+
+/* When checkbox is checked, change + to - */
+.faq-item input:checked + .faq-question .toggle::after {
+    content: '-';
+}
+
+/* FAQ Answer */
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    color: #999;
+    line-height: 1.5;
+    transition: max-height 0.3s ease;
+    margin-top: 10px;
+}
+
+/* Show answer when checkbox is checked */
+.faq-item input:checked ~ .faq-answer {
+    max-height: 500px; /* enough for text */
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .faq {
+        padding: 50px 20px;
+    }
+
+    .faq-item {
+        padding: 15px 20px;
+    }
+
+    .faq-answer {
+        font-size: 0.95rem;
+    }
+}
+
+.final-cta {
+    background-color: #000;
+    color: #fff;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.final-cta-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.cta-text {
+    font-size: 1.2rem;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+/* Reuse my existing get-started-form styles */
+/* Section wrapper */
+.final-cta {
+    background-color: #000;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+/* Center the form using margin auto */
+.get-started-form {
+    width: 100%;
+}
+
+/* This is the key line */
+.form-control {
+    display: flex;
+    max-width: 700px;
+    margin: 0 auto; /* THIS centers it */
+}
+
+/* Email input */
+.form-control input {
+    flex: 1;
+    padding: 16px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    outline: none;
+}
+
+.form-control input::placeholder {
+    color: #b3b3b3;
+}
+
+/* Red button */
+.form-control button {
+    padding: 16px 30px;
+    background-color: #e50914;
+    color: #fff;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+/* FOOTER STYLES */
+.footer {
+    background: #000;          /* Black background */
+    color: #757575;            /* Default text color */
+    padding: 70px 45px;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+.faq details {
+    background: #000;          /* Make the details box fully black */
+    padding: 20px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: none;              /* Remove default border */
+    box-shadow: none;          /* Remove any shadow the browser may add */
+}
+
+.faq summary {
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1.2rem;
+    color: #fff;               /* Make questions white */
+    list-style: none;          /* Remove default arrow if you want custom arrow */
+}
+
+.faq summary::-webkit-details-marker {
+    display: none;             /* Hide default arrow on Chrome/Safari */
+}
+
+.faq p {
+    margin-top: 10px;
+    color: #999;
+    line-height: 1.5;
+}
+.footer-items {
+    display: flex;
+    flex-wrap: wrap;           /* Allow multiple columns */
+    max-width: 1200px;
+    margin: 0 auto;
+    justify-content: space-between;
+}
+.footer ul li, .questions-title {
+    color: #757575;
+}
+.footer-items ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 20px 20px 0;
+    flex: 1 1 150px;           /* flexible columns */
+}
+
+.footer-items li {
+    margin-bottom: 12px;
+}
+
+.footer a {
+    color: #757575;
+    text-decoration: none;
+    transition: color 0.3s, text-decoration 0.3s;
+}
+.footer a:hover {
+    color: #fff;              /* Turn white on hover */
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+/* Footer small print or copyright (optional) */
+.footer p {
+    margin-top: 30px;
+    font-size: 0.8rem;
+    color: #757575;
+    text-align: center;
+}
+
+/* Questions / Call link */
+.questions-title {
+    display: block;
+    color: #757575;
+    font-size: 1rem;
+    margin-bottom: 20px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.questions-title:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* Footer overall */
+.footer {
+    background-color: #000;  
+    color: #757575;          
+    width: 100%;
+    padding: 50px 45px;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 0.875rem;
+}
+
+.footer-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Footer Columns Container */
+.footer-columns {
+    display: flex;
+    justify-content: space-between; /* spreads columns evenly */
+    margin-bottom: 40px;
+}
+
+/* Each column */
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    min-width: 200px; /* ensures columns don't collapse */
+}
+
+/* Vertical spacing between links */
+.footer-links li {
+    margin-bottom: 12px; /* slightly wider vertical spacing */
+}
+
+.footer-links li a {
+    color: #757575;
+    text-decoration: none;
+    transition: color 0.2s;
+    font-size: 0.875rem;
+}
+
+.footer-links li a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* Footer bottom text */
+.footer-copy {
+    color: #757575;
+    font-size: 0.75rem;
+    margin-top: 20px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 1024px) {
+    .footer-columns {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .footer-links {
+        margin-bottom: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer { 
+        padding: 50px 20px;
+    }
+
+    .questions-title {
+        font-size: 0.95rem;
+    }
+}
+
+
+.language {
+    height: 53px;
+    width: 142px;
+    color: #999999;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    border: 1px solid #999999;
+    padding: 0 10px;
+    margin-top: 30px;
+}
+
+.language select {
+    margin-left: 10px;
+    border: none;
+    appearance: none;
+    background: black;
+    color: #999999;
+}
